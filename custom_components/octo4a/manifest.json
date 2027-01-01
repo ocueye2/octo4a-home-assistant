@@ -1,1 +1,11 @@
-{"codeowners":["@ocueye2"],"config_flow":true,"documentation":"https://github.com/ocueye2/octo4a-home-assistant","domain":"octo4a","iot_class":"local_polling","issue_tracker":"https://github.com/ocueye2/octo4a-home-assistant/issues","name":"Octo4a (OctoPrint)","requirements":[],"version":"0.1.0"}
+{
+  "domain": "octo4a",
+  "name": "Octo4a (OctoPrint)",
+  "codeowners": ["@ocueye2"],
+  "config_flow": true,
+  "documentation": "https://github.com/ocueye2/octo4a-home-assistant",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/ocueye2/octo4a-home-assistant/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
